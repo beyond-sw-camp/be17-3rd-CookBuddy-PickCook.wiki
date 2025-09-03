@@ -1,5 +1,5 @@
 ## 시스템 아키텍처
-<img width="1440" height="1024" alt="시스템 아키텍처(모놀리식)" src="https://github.com/user-attachments/assets/e9fe35b7-c24d-4360-90e1-257d84a878ec" />
+![시스템 아키텍처(3계층 아키텍처)](https://github.com/user-attachments/assets/a61eddd6-8256-4115-91cd-765861de7412)
 
 ---
 ## 소프트웨어 아키텍처
